@@ -7,9 +7,13 @@ const passwordConfirmation = document.getElementById("password-confirmation");
 form.addEventListener("submit", (event) => {
     event.preventDefault();
 
+<<<<<<< HEAD
     checkForm();
 
     alert("FORMULÁRIO CRIADO COM SUCESSO!")
+=======
+    checkInputUsername();
+>>>>>>> ca713126d38cbb05541c5e6460c1f44d421883a8
 })
 
 function checkInputUsername(){
@@ -19,11 +23,16 @@ function checkInputUsername(){
         errorInput(username, "Preencha um username!")
     }else{
         const formItem = username.parentElement;
+<<<<<<< HEAD
         formItem.className = "form-content"
+=======
+        formItem.classList = "form-content"
+>>>>>>> ca713126d38cbb05541c5e6460c1f44d421883a8
     }
 
 }
 
+<<<<<<< HEAD
 function checkInputEmail(){
     const emailValue = email.value;
 
@@ -66,6 +75,8 @@ function checkForm(){
 }
  
 
+=======
+>>>>>>> ca713126d38cbb05541c5e6460c1f44d421883a8
 function errorInput(input, message){
     const formItem = input.parentElement;
     const textMesssage = formItem.querySelector("a")
